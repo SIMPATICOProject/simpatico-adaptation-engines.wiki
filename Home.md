@@ -6,3 +6,6 @@ The properties file can contain:
 
 * `supportedLanguages`: a list of comma-separated supported languages (for example, `en, it, es`).
 * `ml_address`: the address of TWM language guesser (see [this website](https://bitbucket.org/cgiuliano/twm-service) for more information).
+* `ml_min_confidence`: confidence for the language guesser.
+
+Then you can configure the settings for
