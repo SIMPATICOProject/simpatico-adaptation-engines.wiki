@@ -8,4 +8,4 @@ The properties file can contain:
 * `ml_address`: the address of TWM language guesser (see [this website](https://bitbucket.org/cgiuliano/twm-service) for more information).
 * `ml_min_confidence`: confidence for the language guesser.
 
-Then you can configure the settings for
+Then you can configure the settings for the languages, using the format `XX.property`, where `XX` is the language and `property` is the [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) property. You can use `all` as the language name to set a property for all languages.
