@@ -24,7 +24,12 @@ The output is a JSON with the following properties:
 * `text`: the input text.
 * `readability`: a set of linguistic measures that give information about the text difficulty.
 * `isSyntSimplified`: a boolean value, `true` if the syntactic simplified version is different from the original text.
+* `syntSimplifiedVersion`: result of the syntactic simplification module.
+* `linkings`: a set of spans linked to Wikipedia.
+* `simplifications`: a set of spans where lexical simplification is applied.
+* `sentences`: array of annotated sentences in Stanford JSON format.
 
+Example:
 
 ```
 {
