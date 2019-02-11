@@ -25,3 +25,17 @@ After pressing the blue button, the text is analyzed.
 
 ![Readability screen](https://raw.githubusercontent.com/SIMPATICOProject/simpatico-adaptation-engines/master/src/main/resources/screen2.png)
 
+On the left side, one can see the original text split by sentences. As a suggestion for a further simplification, the longest ones are highlighted. The "Lex Simps" tab highlight the words marked as difficult for which the system can give a suggestion. The "Synt Simps" tab runs the [syntactic simplification engine](https://github.com/SIMPATICOProject/SimpaticoTAEServer) and shows the output for each sentences of the text. The "Defs" tab provides definitions for complex words. Finally, the "Wiki links" tab run [The Wiki Machine](https://bitbucket.org/fbk/twm-lib) to extract links to Wikipedia for the entities in the text.
+Under the text, a chart gives statistics on part of speech tags.
+
+
+On the right side, the first part contains statistics on the given text. The "Difficulty levels" section provides shallow information about the readability. In the third section, some aspects of the readability are investigated and the corresponding values are given.
+
+* `propositionsAvg`: average number of clauses for each sentence
+* `subordinateRatio`: ratio between subordinate and coordinate clauses
+* `ttrValue`: token-type ratio, showing the linguistic richness of the text
+* `density`: lexical density, ratio between content and functional words
+* `wordsAvg`: average number of words for each sentence
+* `deppAvg`: average depth of the syntactic tree
+
+The last section, "Linguistic annotations" contains part-of-speech tags and dependency information for the input text.
